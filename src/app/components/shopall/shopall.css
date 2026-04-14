@@ -1,0 +1,171 @@
+
+        .shop-sidebar {
+        width: 440px;              
+        padding: 20px 10px;
+        font-family: "Helvetica", sans-serif;
+        color: black;
+        }
+
+        .sb-title {
+        font-family: Georgia, serif;
+        font-size: 26px;
+        margin: 0;
+        }
+
+        .sb-title.filter {
+        margin-top: 150px;
+        }
+
+        .sb-line {
+        height: 1px;
+        background: black;
+        margin: 14px 0 20px;
+        }
+
+        .sb-links {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding-left: 0;
+        
+        }
+
+        .sb-links a:hover {
+            color:grey;
+            cursor: pointer;
+            border-bottom: 1px solid grey;
+        }
+
+        .sb-head {
+        width: 100%;
+        border: none;
+        padding-bottom: 16px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 20px;
+        } 
+
+        .price-range {
+        width: 100%;
+        appearance: none;
+        height: 3px;
+        background: black;
+        margin: 10px 0;
+        }
+
+        .price-range::-webkit-slider-thumb {
+        appearance: none;
+        width: 16px;
+        height: 16px;
+        background: black;
+        border-radius: 50%;
+        }
+
+        .price-values {
+        display: flex;
+        justify-content: space-between;
+        }
+
+        .shopall{
+            padding-left:60px;
+            padding-bottom: 60px;
+            margin-bottom: 40px;
+            display: flex;
+            flex-direction: row;
+            column-gap: 50px;
+            padding-top: 30px;
+            background-color: rgb(238, 238, 238);
+        }
+
+        main{
+            padding-top:20px;
+        }
+
+        main p{
+            padding-top:10px;
+            padding-right: 100px;
+        }
+
+        main .p2{
+            padding-top:60px;
+        }
+
+        .book-collection{
+            margin-top: 30px;
+            display: flex;
+            column-gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .book-collection img{
+            width:450px;
+            height: 450px;
+
+        }
+
+        .book-collection div{
+            display: flex;
+            flex-direction: column;
+        }
+
+        .book-collection a{
+            text-decoration: none;
+            color:black;
+            padding-top:30px;
+        }
+
+        .book-collection a:hover{
+            transition-duration: 0.3s;
+            color:grey;
+        }
+
+        .book-collection img:hover{
+            transition-duration: 0.3s;
+            border: 1px solid grey;
+        }
+
+        @media screen and (max-width: 768px){
+
+            .shopall{
+                flex-direction: column;
+                padding: 20px 16px;
+                gap: 30px;
+            }
+
+            .shop-sidebar{
+                width: 100%;
+                flex: 0 0 auto;
+                padding: 10px 0;
+            }
+
+            .sb-title.filter{
+                margin-top: 60px;
+            }
+
+            .book-collection{
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            main .p2{
+                padding-top: 25px;
+            }
+          }
+           .left-side, .right-side{
+        width: 50%;               
+    }
+
+    .left-side h1{
+        font-size: 20px;
+    }
+
+    .left-side p, .right-side p{
+        font-size: 14px;
+    }
+
+    .left-side div i{
+        margin-top: 40px;
+        font-size: 24px !important;
+    }
+    

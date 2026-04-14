@@ -1,0 +1,32 @@
+
+.footer-div{
+    display: flex;
+    margin-left:100px;
+    margin-right: 100px;
+    column-gap:700px;
+    color:black;
+}
+
+* button{
+    transition-duration: 0.1s;
+    cursor: pointer;
+}
+* button:hover{
+    transition-duration: 0.1s;
+    background-color: black;
+    color:white;
+}
+.section-3 img{
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+.section-3 img:hover{
+    transition-duration: 0.3s;
+    border:2px solid black;
+}
+.social-icons i{
+    cursor: pointer;
+}
+.social-icons i:hover{
+    color:grey;
+}
